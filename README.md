@@ -1,4 +1,4 @@
-# Ask Eddy API Playwright Tests
+# Swagger API Playwright Tests
 
 This project contains comprehensive Playwright API tests for the Ask Eddy API, with a focus on **user roles and permissions management**. The tests cover all major endpoints including authentication, user management, role-based access control, and business operations.
 
